@@ -1,7 +1,7 @@
 const QUIZ_CONFIG = {
   "id": "ana203-oogenesis-spermatogenesis",
   "mode": "tutor-immediate",
-  "title": "ANA203 — Oogenesis, Spermatogenesis & Embryology",
+  "title": "ANA203 — Oogenesis, Spermatogenesis, and Other Topics Covered",
   "subject": "Human Reproductive Embryology",
   "quizNumber": "ANA203",
   "tutorName": "SanctumVault",

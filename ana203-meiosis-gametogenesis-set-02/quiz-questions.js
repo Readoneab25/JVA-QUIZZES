@@ -230,12 +230,12 @@ const QUESTIONS = [
     "subject": "Meiosis and Gametogenesis"
   },
   {
-    "q": "The theca interna is primarily associated with production of:",
+    "q": "Theca interna cells contribute to oestrogen production mainly by:",
     "c": [
-      "Sperm enzymes",
-      "Oestrogens and progesterone precursors",
-      "Only testosterone in the female",
-      "Neural crest derivatives"
+      "Producing androgens that granulosa cells convert to oestrogens",
+      "Converting oestrogens directly into sperm enzymes",
+      "Secreting follicular fluid to form the antrum",
+      "Producing the zona pellucida"
     ],
     "subject": "Meiosis and Gametogenesis"
   },

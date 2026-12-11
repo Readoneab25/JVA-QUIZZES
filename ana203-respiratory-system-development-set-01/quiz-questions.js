@@ -240,12 +240,12 @@ const QUESTIONS = [
     "subject": "Lung Buds, Germ Layers and Bronchial Tree"
   },
   {
-    "q": "The branching pattern of tertiary bronchi establishes the adult:",
+    "q": "The mesoderm covering the outside of the developing lung forms the:",
     "c": [
-      "Bronchopulmonary segments",
-      "Pleural cavities",
-      "Laryngeal recesses",
-      "Tracheoesophageal ridges"
+      "Parietal pleura",
+      "Visceral pleura",
+      "Pleuroperitoneal folds",
+      "Pericardium"
     ],
     "subject": "Lung Buds, Germ Layers and Bronchial Tree"
   },
@@ -260,12 +260,12 @@ const QUESTIONS = [
     "subject": "Lung Buds, Germ Layers and Bronchial Tree"
   },
   {
-    "q": "During this expansion, the lung lodges into the narrow:",
+    "q": "The somatic mesoderm lining the inside of the body wall forms the:",
     "c": [
-      "Uterine cavity",
-      "Pericardial cavity",
-      "Pericardioperitoneal canal",
-      "Cloacal membrane"
+      "Visceral pleura",
+      "Bronchial epithelium",
+      "Parietal pleura",
+      "Lung cartilage"
     ],
     "subject": "Lung Buds, Germ Layers and Bronchial Tree"
   },
@@ -290,12 +290,12 @@ const QUESTIONS = [
     "subject": "Lung Buds, Germ Layers and Bronchial Tree"
   },
   {
-    "q": "After this separation, the remaining spaces become the:",
+    "q": "The space between the visceral and parietal pleura is the:",
     "c": [
-      "Pericardial cavities",
-      "Primitive pleural cavities",
-      "Intervillous spaces",
-      "Chorionic cavities"
+      "Pericardial cavity",
+      "Pleural cavity",
+      "Peritoneal cavity",
+      "Foregut"
     ],
     "subject": "Lung Buds, Germ Layers and Bronchial Tree"
   }

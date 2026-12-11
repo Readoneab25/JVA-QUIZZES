@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ANA203 — Embryology of the Skin (Integumentary System) | Epidermis and Specialized Epidermal Cells | Set 01</title>
+<style>
+:root{--bg:#1E1B4B;--card:#312E81;--choice:#4338CA;--accent:#22D3EE;--button:#C084FC;--muted:#cbd5e1;--white:#f8fafc;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:var(--bg);color:var(--white)}button,input{font:inherit}.wrap{max-width:960px;margin:auto;padding:18px}
+header,.card{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+header{padding:16px;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.brand{display:flex;gap:12px;align-items:center}.brand-logo{width:58px;height:58px;border-radius:12px;background:#fff}.h1{margin:0;font-size:clamp(19px,3vw,27px)}.meta,.footer{color:var(--muted);font-size:13px;margin-top:6px}.timer-box{padding:8px 12px;border:1px solid rgba(251,191,36,.3);border-radius:12px;text-align:center}.timer-label{display:block;font-size:10px;color:#fde68a}.timer{font-size:20px;font-weight:800;color:#fbbf24}
+.card{padding:20px;margin-top:17px}.eyebrow{color:#67e8f9;font-size:11px;font-weight:800;text-transform:uppercase}.card-title{margin:7px 0}.field-label{display:block;margin:15px 0 6px;font-weight:700;font-size:13px}.text-input{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:rgba(67,56,202,.7);color:#fff}.start-row,.controls,.actions{display:flex;gap:9px;justify-content:space-between;flex-wrap:wrap;margin-top:16px}button{border:0;border-radius:10px;padding:11px 15px;background:var(--button);color:#172033;font-weight:750;cursor:pointer}button.white-button{background:#fff;color:#172033}button.secondary{background:transparent;border:1px solid var(--line);color:#fff}.progress-row{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}.progress{height:8px;background:rgba(255,255,255,.08);border-radius:20px;margin:9px 0 20px;overflow:hidden}.progress i{display:block;height:100%;background:var(--accent)}.question{font-size:19px;font-weight:700;line-height:1.5;margin-bottom:15px}.choices{display:flex;flex-direction:column;gap:9px}.choice{padding:13px;border-radius:11px;background:var(--choice);cursor:pointer;line-height:1.45}.choice.selected{outline:2px solid var(--accent);background:var(--accent);color:#062b35}.result{padding:16px;background:rgba(0,0,0,.2);border-radius:12px}.review{margin-top:14px}.q-review{padding:13px;border:1px solid var(--line);border-radius:11px;margin:9px 0}.ok{color:#86efac}.bad{color:#fca5a5}.page-actions{text-align:center;margin:18px 0}.page-actions button{margin:4px}.designer{text-align:center;color:var(--muted);font-size:12px}@media(max-width:600px){.wrap{padding:10px}.card{padding:16px}.question{font-size:17px}}
+
+/* SanctumVault current quiz visual system: teal/blue, mobile-first */
+:root{--bg:#0a1721;--card:#162c44;--choice:#1c3952;--accent:#5fdfc3;--button:#5fdfc3;--muted:#b6c7db;--line:rgba(151,213,215,.19)}
+body{background:radial-gradient(ellipse at top,#183e54,#08131f 74%);line-height:1.5}
+.wrap{max-width:940px;padding:22px 17px 70px}
+header,.card{background:#152b42;border:1px solid rgba(151,213,215,.18);box-shadow:0 16px 35px #0003}
+header{gap:14px}
+.brand-logo{background:#0a1721;width:58px;height:58px;object-fit:contain}
+.h1{font-weight:800}
+.eyebrow{color:#89e4cc;letter-spacing:.11em}
+.timer-box{border-color:#a7dfbd44;background:#0a2237}
+.timer{color:#ffe4a0;font-variant-numeric:tabular-nums}
+.text-input{background:#071c31;border-color:#82b8b554}
+.choice{background:#1c3952;border:1px solid #9ebfcc44}
+.choice.selected{background:#276657;color:white;outline:2px solid #9bf4d0}
+button{background:#5fdfc3;color:#09242d}
+button.secondary{border-color:#9ebfcc55;color:#e4f3fb}
+button:focus-visible,.nav-number:focus-visible{outline:3px solid #fce4a3;outline-offset:3px}
+.progress{background:#2a4250}.progress i{background:#65dfc4}
+.quiz-badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.quiz-badges span{border:1px solid #97d5d758;border-radius:999px;padding:6px 10px;color:#d7edf4;font-size:12px}
+.question-nav{margin-top:22px;border-top:1px solid var(--line);padding-top:15px}
+.question-nav h3{font-size:14px;margin:0 0 10px}
+.question-grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px}
+.nav-number{padding:0;min-width:0;height:39px;background:#1c3952;color:#d9e9f5;border:1px solid #9ebfcc55;border-radius:9px}
+.nav-number.answered{background:#276657;color:white}
+.nav-number.active{outline:2px solid #d2f89e;outline-offset:2px}
+.nav-count{color:#b6c7db;font-size:12px;margin:10px 0 0}
+@media(max-width:600px){.wrap{padding:12px 12px 40px}header{padding:12px}.card{padding:17px}.brand-logo{width:43px;height:43px}.h1{font-size:20px}.timer-box{min-width:78px;padding:7px}.timer{font-size:17px}.question-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.controls>div{display:flex;gap:8px;width:100%}.controls>div button{flex:1}.controls>button{width:100%}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}
+
+/* Mobile usability improvements */
+html{min-width:0;overflow-x:hidden;-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{min-width:0;overflow-x:hidden}
+.wrap{width:100%;min-width:0}
+header,.brand,.card,.result,.q-review{min-width:0}
+.brand{flex:1 1 0}
+.brand>div{min-width:0}
+.h1{overflow-wrap:anywhere;line-height:1.22}
+.meta{overflow-wrap:anywhere}
+.timer-box{flex:0 0 auto}
+.text-input{min-width:0;min-height:48px;font-size:16px}
+button{min-height:44px;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.choice{width:100%;min-height:52px;text-align:left;white-space:normal;overflow-wrap:anywhere;font-size:15px}
+.question{overflow-wrap:anywhere}
+.question-grid{grid-template-columns:repeat(7,minmax(0,1fr));gap:7px}
+.nav-number{min-height:42px;font-size:13px}
+.controls{align-items:stretch}
+.controls>div{display:flex;gap:8px}
+.controls>div button{min-width:0}
+#submit{min-width:135px}
+.q-review{overflow-wrap:anywhere}
+.q-review strong{display:block;line-height:1.5;margin-bottom:8px}
+.q-review>div{margin-top:7px;line-height:1.5;overflow-wrap:anywhere}
+@media(max-width:600px){
+ .wrap{padding:10px 10px calc(28px + env(safe-area-inset-bottom))}
+ header{display:flex;align-items:center;gap:10px;padding:12px;border-radius:15px}
+ .brand{gap:9px;flex:1 1 auto}
+ .brand-logo{width:42px;height:42px;flex:0 0 42px}
+ .h1{font-size:clamp(16px,4.6vw,20px);line-height:1.2}
+ header .meta{font-size:11px;line-height:1.35}
+ .timer-box{min-width:70px;padding:7px 8px}
+ .timer-label{font-size:9px}
+ .timer{font-size:17px}
+ .card{margin-top:11px;padding:14px;border-radius:15px}
+ .card-title{font-size:19px;line-height:1.3}
+ .card p{line-height:1.5}
+ .quiz-badges{gap:6px}
+ .quiz-badges span{font-size:11px;padding:6px 8px}
+ .field-label{font-size:14px}
+ .text-input{padding:12px}
+ .start-row{margin-top:14px}
+ #start{width:100%;min-height:48px}
+ .progress-row{font-size:11px;gap:8px}
+ .progress{margin:8px 0 16px}
+ .question{font-size:17px;line-height:1.5;margin-bottom:12px}
+ .choices{gap:8px}
+ .choice{padding:13px 12px;min-height:50px;font-size:15px}
+ .question-nav{margin-top:17px;padding-top:13px}
+ .question-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:7px}
+ .nav-number{height:42px;min-height:42px;border-radius:8px}
+ .controls{gap:8px;margin-top:14px}
+ .controls>div{width:100%}
+ .controls>div button{flex:1;padding:11px 8px}
+ #submit{width:100%;min-height:48px}
+ .footer{font-size:11px;line-height:1.5}
+ .actions{display:grid;grid-template-columns:1fr;gap:8px}
+ .actions button{width:100%}
+ .page-actions{margin:14px 0 0}
+ .page-actions>button{width:100%;min-height:46px;margin:0 0 8px}
+ .result{padding:13px}
+ .q-review{padding:11px}
+}
+@media(max-width:360px){
+ .wrap{padding-left:8px;padding-right:8px}
+ header{padding:10px;gap:7px}
+ .brand-logo{width:36px;height:36px;flex-basis:36px}
+ .brand{gap:7px}
+ .h1{font-size:16px}
+ header .meta{font-size:10px}
+ .timer-box{min-width:64px;padding:6px}
+ .timer{font-size:16px}
+ .card{padding:12px}
+ .question-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+ .nav-number{height:40px;min-height:40px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+</style></head>
+<body><div class="wrap">
+<header><div class="brand"><img class="brand-logo" src="../ana203-heart-development-set-01/logo.svg" alt="SanctumVault"><div><h1 class="h1" id="title"></h1><div class="meta" id="meta"></div><div class="meta">EPIDERMIS AND SPECIALIZED EPIDERMAL CELLS · SET 01</div></div></div><div class="timer-box"><span class="timer-label">TIME LEFT</span><span class="timer" id="timer">40:00</span></div></header>
+<div class="card" id="intro"><span class="eyebrow">Online assessment</span><h2 class="card-title">30 questions. One clear goal.</h2><p class="meta">No login required. Enter your name to begin. Your result is saved to SanctumVault.</p><div class="quiz-badges"><span>30 questions</span><span>40 minutes</span><span>1 mark per question</span><span>No login required</span></div><label class="field-label">Name</label><input class="text-input" id="name" placeholder="Enter your name" autocomplete="name"><div class="start-row"><button class="white-button" id="start">Start Quiz</button></div></div>
+<div class="card" id="quiz" style="display:none"><div class="progress-row"><span>Question <span id="num">1</span> of <span id="total"></span></span><span><span id="pct">0</span>% complete</span></div><div class="progress"><i id="bar"></i></div><div id="area"></div><div class="question-nav" aria-label="Jump to a question"><h3>Jump to a question:</h3><div class="question-grid" id="question-grid"></div><p id="nav-count" class="nav-count"></p></div><div class="controls"><div><button class="secondary" id="prev">Previous</button> <button id="next">Next</button></div><button class="secondary" id="submit">Submit Quiz</button></div><p id="submitError" class="bad" role="alert" aria-live="polite"></p><p class="footer">You can move between questions and review your answers after submission. The quiz submits automatically when time expires.</p></div>
+<div class="card" id="result" style="display:none"><div class="result"><h2 id="score"></h2><div class="meta" id="summary"></div></div><div class="review" id="review"></div><div class="actions"><button id="retry">Retake Quiz</button><button class="secondary" id="export">Export Results</button></div></div>
+<div class="page-actions"><button class="white-button" id="share">Share Quiz</button><div class="designer">Designed by Sanctum</div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="quiz-config.js"></script><script src="quiz-questions.js"></script>
+<script>
+"use strict";
+const cfg=QUIZ_CONFIG;
+const total=QUESTIONS.length;
+const el=id=>document.getElementById(id);
+const valid=total===cfg.questionCount&&QUESTIONS.every(q=>q&&typeof q.q==="string"&&q.q.trim()&&Array.isArray(q.c)&&q.c.length===4&&q.c.every(x=>typeof x==="string"&&x.trim()));
+if(!valid){el("start").disabled=true;throw new Error("Invalid ANA203 question bank");}
+el("title").textContent=cfg.title;
+document.title=cfg.title+" · SanctumVault Quiz";
+el("timer").textContent=String(cfg.timeMinutes).padStart(2,"0")+":00";
+el("meta").textContent=cfg.subject+" • "+cfg.quizNumber+" • "+total+" multiple-choice questions";
+el("total").textContent=total;
+el("intro").querySelector(".card-title").textContent=total+" questions. One clear goal.";
+const supabaseClient=window.supabase.createClient(
+ "https://mgmckntsfukikkmwdsee.supabase.co",
+ "sb_publishable_msspxVHxSKf9lZ6oXR-nbw_Ds3QLUTM"
+);
+let idx=0,seconds=cfg.timeMinutes*60,timer=null,submitting=false,finished=false;
+const answers=Array(total).fill(null);
+const letter=i=>String.fromCharCode(65+i);
+function render(){
+ const q=QUESTIONS[idx];
+ el("num").textContent=idx+1;
+ el("pct").textContent=Math.round(answers.filter(x=>x!==null).length/total*100);
+ el("bar").style.width=Math.round(answers.filter(x=>x!==null).length/total*100)+"%";
+ const area=el("area");area.replaceChildren();
+ const qtext=document.createElement("div");qtext.className="question";qtext.textContent=(idx+1)+". "+q.q;area.append(qtext);
+ const choices=document.createElement("div");choices.className="choices";
+ q.c.forEach((choice,i)=>{
+  const button=document.createElement("button");button.type="button";
+  button.className="choice"+(answers[idx]===i?" selected":"");
+  button.textContent=letter(i)+". "+choice;
+  button.setAttribute("aria-pressed",String(answers[idx]===i));
+  button.onclick=()=>{if(submitting||finished)return;answers[idx]=i;render();};
+  choices.append(button);
+ });
+ area.append(choices);renderNavigator();
+}
+function renderNavigator(){
+ const grid=el("question-grid");grid.replaceChildren();
+ answers.forEach((answer,i)=>{
+  const button=document.createElement("button");button.type="button";
+  button.className="nav-number"+(answer!==null?" answered":"")+(idx===i?" active":"");
+  button.textContent=i+1;
+  button.setAttribute("aria-label","Question "+(i+1)+(answer!==null?", answered":", unanswered"));
+  if(idx===i)button.setAttribute("aria-current","step");
+  button.onclick=()=>{if(finished||submitting)return;idx=i;render();};
+  grid.append(button);
+ });
+ el("nav-count").textContent=answers.filter(x=>x!==null).length+" of "+total+" answered";
+}
+function tick(){
+ const m=Math.floor(seconds/60),s=seconds%60;
+ el("timer").textContent=String(m).padStart(2,"0")+":"+String(s).padStart(2,"0");
+ if(seconds<=0){clearInterval(timer);submit(true);return;}
+ seconds--;
+}
+function showSubmissionError(message){
+ el("submitError").textContent=message||"Your result could not be saved. Check your connection and retry.";
+ el("submit").disabled=false;
+ submitting=false;
+}
+function showResult(data){
+ finished=true;clearInterval(timer);
+ el("quiz").style.display="none";el("result").style.display="block";
+ el("score").textContent="You scored "+data.score+" out of "+data.total_questions;
+ el("summary").textContent="Percentage: "+Number(data.percentage).toFixed(1)+"%";
+ const list=el("review");list.replaceChildren();
+ data.review.forEach((item,i)=>{
+  const q=QUESTIONS[i],selected=answers[i];
+  const correctIndex=Number(item.correctIndex);
+  const isCorrect=selected!==null&&selected===correctIndex;
+  const card=document.createElement("div");card.className="q-review";
+  const heading=document.createElement("strong");heading.textContent=(i+1)+". "+q.q;
+  const status=document.createElement("div");status.className=isCorrect?"ok":"bad";
+  status.textContent=isCorrect?"✓ Correct":selected===null?"Not answered":"✗ Incorrect";
+  const your=document.createElement("div");your.textContent="Your answer: "+(selected===null?"Not answered":letter(selected)+". "+q.c[selected]);
+  const correct=document.createElement("div");correct.className="ok";
+  correct.textContent="Correct answer: "+(Number.isInteger(correctIndex)&&correctIndex>=0&&correctIndex<4?letter(correctIndex)+". "+q.c[correctIndex]:"Unavailable");
+  card.append(heading,status,your,correct);list.append(card);
+ });
+ el("submitError").textContent="";
+}
+async function submit(expired=false){
+ if(finished||submitting)return;
+ const unanswered=answers.filter(x=>x===null).length;
+ if(!expired&&unanswered&&!confirm("You have "+unanswered+" unanswered questions. Submit anyway?"))return;
+ submitting=true;el("submit").disabled=true;el("submitError").textContent="";
+ const payload=answers.map(selectedIndex=>({selectedIndex}));
+ try{
+  const {data,error}=await supabaseClient.rpc("submit_standalone_quiz",{
+   p_quiz_id:cfg.id,
+   p_student_name:el("name").value.trim(),
+   p_institution:"Not provided",
+   p_answers:payload
+  });
+  if(error)throw new Error(error.message||"The server could not confirm your submission.");
+  if(!data||data.quiz_id!==cfg.id||!Number.isInteger(data.score)||data.total_questions!==total||!Array.isArray(data.review)||data.review.length!==total)throw new Error("The server returned an incomplete result. Please retry.");
+  if(data.result_token){localStorage.setItem("sv_last_quiz_result_token",data.result_token);window._resultToken=data.result_token;}
+  showResult(data);
+ }catch(error){console.error("ANA203 submission failed",error);showSubmissionError(error.message);}
+}
+el("start").onclick=()=>{
+ const name=el("name").value.trim();
+ if(name.length<2||name.length>120){alert("Enter a name between 2 and 120 characters.");return;}
+ el("intro").style.display="none";el("quiz").style.display="block";render();tick();timer=setInterval(tick,1000);
+};
+el("next").onclick=()=>{if(idx<total-1){idx++;render();}};
+el("prev").onclick=()=>{if(idx>0){idx--;render();}};
+el("submit").onclick=()=>submit(false);
+el("retry").onclick=()=>location.reload();
+el("share").onclick=()=>{
+ const shareUrl=window.location.href;
+ if(navigator.share)navigator.share({title:cfg.title,text:"Take ANA203 — Embryology of the Skin (Integumentary System) | Epidermis and Specialized Epidermal Cells | Set 01 on SanctumVault.",url:shareUrl}).catch(()=>{});
+ else if(navigator.clipboard)navigator.clipboard.writeText(shareUrl).then(()=>alert("ANA203 quiz link copied."));
+};
+el("export").onclick=()=>{
+ const text=[cfg.title,"Score: "+(el("score").textContent||""),"",...Array.from(el("review").children).map((node,i)=>node.innerText)].join("\n");
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([text],{type:"text/plain"}));a.download="ana203-skin-integumentary-system-set-01-results.txt";a.click();URL.revokeObjectURL(a.href);
+};
+</script></body></html>
